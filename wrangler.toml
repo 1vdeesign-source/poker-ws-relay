@@ -1,4 +1,4 @@
-name = "game-ws-relay"
+name = "poker-ws-relay"
 main = "ws-relay-worker.js"
 compatibility_date = "2026-10-01"
 
